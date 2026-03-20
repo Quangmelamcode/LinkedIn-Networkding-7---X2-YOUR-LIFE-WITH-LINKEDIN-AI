@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X2 YOUR LIFE WITH LINKEDIN & AI</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome cho Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#ffb74d',
+                            DEFAULT: '#f97316', // Orange 500
+                            dark: '#c2410c',   // Orange 700
+                        },
+                        dark: {
+                            DEFAULT: '#111827',
+                            card: '#1f2937',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles cho các hiệu ứng nhỏ */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #f97316, #fb923c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 antialiased selection:bg-brand selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <!-- Logo Placeholder -->
+                    <div class="w-10 h-10 bg-brand text-white rounded-lg flex items-center justify-center font-bold text-xl shadow-lg">
+                        S
+                    </div>
+                    <span class="font-bold text-xl tracking-tight text-gray-900">SHE GLOBAL</span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-sm font-medium text-gray-600 hover:text-brand transition">Giới thiệu</a>
+                    <a href="#speakers" class="text-sm font-medium text-gray-600 hover:text-brand transition">Diễn giả</a>
+                    <a href="#panel" class="text-sm font-medium text-gray-600 hover:text-brand transition">Panel Talk</a>
+                    <a href="#ticket" class="text-sm font-medium text-gray-600 hover:text-brand transition">Giá vé</a>
+                    <a href="#register" class="bg-brand hover:bg-brand-dark text-white px-6 py-2.5 rounded-full text-sm font-semibold transition shadow-md shadow-brand/30 transform hover:-translate-y-0.5">
+                        Đăng Ký Ngay
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Dark tone for premium feel) -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 bg-dark overflow-hidden">
+        <div class="absolute inset-0">
+            <!-- Subtle background pattern/gradient -->
+            <div class="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900"></div>
+            <div class="absolute right-0 top-0 w-1/2 h-full bg-brand opacity-5 blur-[150px] rounded-full"></div>
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center lg:text-left flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-3/5 space-y-8">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gray-800 border border-gray-700 text-brand text-sm font-medium mb-4">
+                    <i class="fa-solid fa-rocket"></i> Hội thảo chuyên sâu
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight">
+                    X2 YOUR LIFE WITH <br>
+                    <span class="gradient-text">LINKEDIN & AI</span>
+                </h1>
+                <p class="text-xl text-gray-300 font-medium">
+                    X2 Vị thế – X2 Hiệu suất – X2 Cơ hội
+                </p>
+                <p class="text-base text-gray-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Trong thời đại AI, không chỉ “giỏi là đủ” – bạn cần biết cách thể hiện mình và tận dụng công cụ để mở ra cơ hội. Đừng để bản thân bị bỏ lại phía sau.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center gap-6 justify-center lg:justify-start">
+                    <div class="flex items-center gap-3 text-gray-300">
+                        <div class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center text-brand">
+                            <i class="fa-regular fa-calendar text-xl"></i>
+                        </div>
+                        <div class="text-left">
+                            <p class="text-sm text-gray-400">Thời gian</p>
+                            <p class="font-semibold text-white">13:00 – 17:00 | 11/04/2026</p>
+                        </div>
+                    </div>
+                    <div class="hidden sm:block w-px h-12 bg-gray-700"></div>
+                    <div class="flex items-center gap-3 text-gray-300">
+                        <div class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center text-brand">
+                            <i class="fa-solid fa-location-dot text-xl"></i>
+                        </div>
+                        <div class="text-left">
+                            <p class="text-sm text-gray-400">Địa điểm</p>
+                            <p class="font-semibold text-white">Q3, TP. Hồ Chí Minh</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-4">
+                    <a href="#register" class="inline-block w-full sm:w-auto text-center bg-brand hover:bg-brand-dark text-white px-8 py-4 rounded-full text-lg font-bold transition shadow-lg shadow-brand/20 transform hover:-translate-y-1">
+                        👉 ĐĂNG KÝ NGAY – SỐ LƯỢNG GIỚI HẠN
+                    </a>
+                </div>
+            </div>
+            
+            <div class="lg:w-2/5 hidden lg:block">
+                <!-- Abstract Hero Image Placeholder -->
+                <div class="relative w-full aspect-square rounded-2xl overflow-hidden shadow-2xl border border-gray-700">
+                    <img src="https://images.unsplash.com/photo-1665686377065-08ba896d16fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI and Networking concept" class="object-cover w-full h-full opacity-80 mix-blend-overlay">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section (Nỗi đau) -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                    ❓ Bạn đang <span class="text-brand">“ẩn danh”</span> trên thị trường… dù năng lực không hề kém?
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Nhiều năm kinh nghiệm với kiến chuyên môn sâu, kinh nghiệm thực tế dày dạn, nhưng:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-lg transition duration-300">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-brand text-2xl mb-6 border border-gray-100">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Chưa tận dụng LinkedIn</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Vì bạn là "người khổng lồ" trong văn phòng nhưng bên ngoài không ai biết đến. Đối tác tìm kiếm tên bạn và chỉ thấy một profile trống trơn, thiếu uy tín.
+                    </p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-lg transition duration-300">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-brand text-2xl mb-6 border border-gray-100">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Chưa áp dụng AI</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Càng giỏi chuyên môn, bạn càng thiếu thời gian, trong khi đối thủ đang dùng AI để "chạy" nhanh gấp 10 lần bạn.
+                    </p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-lg transition duration-300">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-brand text-2xl mb-6 border border-gray-100">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Thiếu chiến lược</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Thiếu chiến lược xây dựng thương hiệu cá nhân nhất quán để thu hút cơ hội. Nội dung của bạn rất hay nhưng... không ai đọc.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section (Sự kiện này giúp gì) -->
+    <section class="py-20 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                        💡 SỰ KIỆN NÀY <span class="text-brand">GIÚP BẠN LÀM GÌ?</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Không chỉ học thêm một kỹ năng. Bạn sẽ nâng cấp toàn diện cách bạn xây dựng sự nghiệp trong thời đại AI.
+                    </p>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-brand/10 text-brand flex items-center justify-center mt-1">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-lg">Thương hiệu cá nhân</h4>
+                                <p class="text-gray-600">Xây dựng thương hiệu cá nhân có chiến lược vững chắc trên nền tảng LinkedIn.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-brand/10 text-brand flex items-center justify-center mt-1">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-lg">Tăng tốc bằng AI</h4>
+                                <p class="text-gray-600">Ứng dụng AI để tăng tốc công việc x2 - x5 - thậm chí x10 lần.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-brand/10 text-brand flex items-center justify-center mt-1">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-lg">Mở rộng Network</h4>
+                                <p class="text-gray-600">Biến network thành cơ hội thật – hợp tác thật – giá trị thật.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border border-gray-100 relative">
+                        <!-- Decorative element -->
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-brand rounded-full opacity-10 blur-xl"></div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-4">Lợi ích khi tham gia</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="font-bold text-brand flex items-center gap-2"><i class="fa-solid fa-brain"></i> Tư duy X2</h4>
+                                <p class="text-gray-600 text-sm mt-1">Hiểu cách xây dựng uy tín và định vị bản thân chuyên nghiệp trên LinkedIn.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-brand flex items-center gap-2"><i class="fa-solid fa-screwdriver-wrench"></i> Công cụ thực chiến</h4>
+                                <p class="text-gray-600 text-sm mt-1">Biết cách ứng dụng AI như một trợ lý đắc lực để tối ưu hiệu suất làm việc.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-brand flex items-center gap-2"><i class="fa-solid fa-handshake"></i> Kết nối chất lượng</h4>
+                                <p class="text-gray-600 text-sm mt-1">Networking cùng cộng đồng 80-120 chuyên gia, solopreneurs và managers cùng chí hướng.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section id="speakers" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    4 Phiên Chia Sẻ <span class="text-brand">Chuyên Sâu</span>
+                </h2>
+                <p class="text-lg text-gray-600">Từ dàn diễn giả hàng đầu trong lĩnh vực Personal Branding, Tech & AI.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Speaker 1 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl transition-all duration-300 group">
+                    <div class="h-48 bg-gray-200 relative overflow-hidden">
+                        <!-- Thêm link ảnh thực tế vào src -->
+                        <img src="https://ui-avatars.com/api/?name=Nguyen+Khang&background=f97316&color=fff&size=512" alt="Nguyễn Hữu Khang" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute bottom-0 left-0 bg-brand text-white text-xs font-bold px-3 py-1 rounded-tr-lg">X2 CƠ HỘI</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-gray-900 mb-1">Nguyễn Hữu Khang</h3>
+                        <p class="text-sm text-brand font-medium mb-4">Biến LinkedIn thành “cánh cửa sự nghiệp”</p>
+                        <p class="text-gray-600 text-sm leading-relaxed line-clamp-4">
+                            Hơn 10 năm kinh nghiệm Marketing (VN & Hoa Kỳ), cựu CMO. Top 1 LinkedIn Creator Vietnam (Favikon, 02/2026) với >20,000 followers. Chuyên gia về personal branding.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Speaker 2 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl transition-all duration-300 group">
+                    <div class="h-48 bg-gray-200 relative overflow-hidden">
+                        <!-- Thêm link ảnh thực tế vào src -->
+                        <img src="https://ui-avatars.com/api/?name=Lam+Hien&background=f97316&color=fff&size=512" alt="Lâm Hiền" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute bottom-0 left-0 bg-brand text-white text-xs font-bold px-3 py-1 rounded-tr-lg">X2 HIỆU SUẤT</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-gray-900 mb-1">Lâm Hiền</h3>
+                        <p class="text-sm text-brand font-medium mb-4">Làm chủ trợ lý ảo NotebookLM & Gemini</p>
+                        <p class="text-gray-600 text-sm leading-relaxed line-clamp-4">
+                            Trainer & ICF Coach. >10 năm kinh nghiệm phát triển thương hiệu (Abbott, Nestlé...). Phong cách "hiểu đúng – ứng dụng được – thay đổi thật".
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Speaker 3 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl transition-all duration-300 group">
+                    <div class="h-48 bg-gray-200 relative overflow-hidden">
+                        <!-- Thêm link ảnh thực tế vào src -->
+                        <img src="https://ui-avatars.com/api/?name=Vo+Nam&background=f97316&color=fff&size=512" alt="Võ Hoàng Nam" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute bottom-0 left-0 bg-brand text-white text-xs font-bold px-3 py-1 rounded-tr-lg">X2 GIÁ TRỊ</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-gray-900 mb-1">Võ Hoàng Nam</h3>
+                        <p class="text-sm text-brand font-medium mb-4">Hệ thống hóa chuyên môn với Diaflow</p>
+                        <p class="text-gray-600 text-sm leading-relaxed line-clamp-4">
+                            >10 năm kinh nghiệm công nghệ (iOS, Android, Python...). Tư duy kỹ thuật giải quyết vấn đề, tối ưu hiệu suất và tạo giải pháp thực tế.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Speaker 4 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl transition-all duration-300 group">
+                    <div class="h-48 bg-gray-200 relative overflow-hidden">
+                        <!-- Thêm link ảnh thực tế vào src -->
+                        <img src="https://ui-avatars.com/api/?name=Truong+Tho&background=f97316&color=fff&size=512" alt="Trương Hoàng Thọ" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute bottom-0 left-0 bg-brand text-white text-xs font-bold px-3 py-1 rounded-tr-lg">X2 VỊ THẾ</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-gray-900 mb-1">Trương Hoàng Thọ</h3>
+                        <p class="text-sm text-brand font-medium mb-4">Công thức AI sáng tạo làm chủ thương hiệu</p>
+                        <p class="text-gray-600 text-sm leading-relaxed line-clamp-4">
+                            Deep Strategic Creative Coach >13 năm kinh nghiệm. Founder cộng đồng AI Creative (>100k members). Top #5 LinkedIn Creator về AI (2025).
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Panel Talk & Host Section -->
+    <section id="panel" class="py-20 bg-gray-900 text-white relative overflow-hidden">
+        <!-- Background accents -->
+        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-brand to-transparent"></div>
+        <div class="absolute -left-32 -bottom-32 w-96 h-96 bg-brand opacity-10 blur-[100px] rounded-full"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                
+                <!-- Panel Talk Info -->
+                <div class="lg:col-span-2 bg-gray-800 rounded-3xl p-8 lg:p-10 border border-gray-700">
+                    <div class="inline-block px-3 py-1 bg-brand/20 text-brand rounded-full text-xs font-bold tracking-wider mb-4 border border-brand/30">
+                        PANEL TALK ĐẶC BIỆT
+                    </div>
+                    <h2 class="text-3xl font-bold mb-4">Nữ Lãnh Đạo Kỷ Nguyên AI:<br> <span class="text-brand">X2 Cơ hội – Nâng tầm ảnh hưởng</span></h2>
+                    <p class="text-gray-300 mb-8 leading-relaxed">
+                        Trong kỷ nguyên AI, cơ hội không chỉ đến từ công nghệ — mà đến từ cách bạn định vị bản thân, ra quyết định và tạo ảnh hưởng. Phiên panel quy tụ những nữ lãnh đạo mang đến góc nhìn đa chiều về cách tận dụng AI để mở rộng cơ hội và xây dựng vị thế bền vững.
+                    </p>
+                    
+                    <h3 class="text-lg font-semibold text-white mb-6 border-b border-gray-700 pb-2">Diễn giả Panel:</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                        <div class="flex items-center gap-4">
+                            <img src="https://ui-avatars.com/api/?name=Hana+Ngo&background=4b5563&color=fff" alt="Hana Ngo" class="w-12 h-12 rounded-full border border-gray-600">
+                            <div>
+                                <p class="font-bold text-sm">Hana Ngo</p>
+                                <p class="text-xs text-brand">CEO/Founder HanaGold</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <img src="https://ui-avatars.com/api/?name=Thanh+Vy&background=4b5563&color=fff" alt="Trần Thanh Nữ Tường Vy" class="w-12 h-12 rounded-full border border-gray-600">
+                            <div>
+                                <p class="font-bold text-sm">Tường Vy</p>
+                                <p class="text-xs text-brand">Founder, FIA Investment</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <img src="https://ui-avatars.com/api/?name=Khanh+Phuong&background=4b5563&color=fff" alt="Khánh Phương Đoàn" class="w-12 h-12 rounded-full border border-gray-600">
+                            <div>
+                                <p class="font-bold text-sm">Khánh Phương</p>
+                                <p class="text-xs text-brand">Co-founder, AI Trainer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Host Info -->
+                <div class="bg-gray-800 rounded-3xl p-8 lg:p-10 border border-gray-700 text-center flex flex-col items-center justify-center">
+                    <div class="w-24 h-24 rounded-full border-4 border-gray-700 overflow-hidden mb-4 relative">
+                        <img src="https://ui-avatars.com/api/?name=Minh+Hung&background=f97316&color=fff" alt="Minh Hưng Lê" class="w-full h-full object-cover">
+                    </div>
+                    <div class="inline-block px-3 py-1 bg-gray-700 text-gray-300 rounded-full text-xs font-bold tracking-wider mb-2">
+                        🎤 HOST CHƯƠNG TRÌNH
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-1">Minh Hưng Lê</h3>
+                    <p class="text-sm text-brand mb-4">(Helena Le)</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        >18 năm kinh nghiệm FMCG & Retail (Tan Hiep Phat, Coca-Cola...). Country Head & Business Consultant. Founder SHE Global Community & Host LinkedIn Networking VN.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Ticket & Payment Section -->
+    <section id="ticket" class="py-20 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Thông Tin <span class="text-brand">Giá Vé</span>
+                </h2>
+                <p class="text-lg text-gray-600">Chọn loại vé phù hợp và thanh toán để giữ chỗ. Số lượng có hạn!</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100 flex flex-col md:flex-row">
+                <!-- Ticket Info -->
+                <div class="md:w-1/2 p-10 bg-white">
+                    <div class="inline-block px-3 py-1 bg-brand/10 text-brand rounded-full text-sm font-bold mb-6">
+                        VÉ TIÊU CHUẨN
+                    </div>
+                    <!-- Thay đổi giá vé ở đây -->
+                    <div class="text-4xl font-extrabold text-gray-900 mb-2">500,000 <span class="text-xl text-gray-500 font-medium">VNĐ</span></div>
+                    <p class="text-gray-500 text-sm mb-8 border-b pb-8">Bao gồm toàn quyền tham gia 4 phiên chia sẻ, panel talk và teabreak networking.</p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-gray-700"><i class="fa-solid fa-check text-green-500"></i> Tham dự trực tiếp (Offline)</li>
+                        <li class="flex items-center gap-3 text-gray-700"><i class="fa-solid fa-check text-green-500"></i> Nhận tài liệu từ diễn giả</li>
+                        <li class="flex items-center gap-3 text-gray-700"><i class="fa-solid fa-check text-green-500"></i> Networking cùng >100 chuyên gia</li>
+                        <li class="flex items-center gap-3 text-gray-700"><i class="fa-solid fa-check text-green-500"></i> Teabreak giải lao</li>
+                    </ul>
+                </div>
+                
+                <!-- Payment QR -->
+                <div class="md:w-1/2 p-10 bg-gray-900 text-white flex flex-col justify-center items-center text-center">
+                    <h3 class="text-xl font-bold mb-2">Thanh toán qua mã QR</h3>
+                    <p class="text-gray-400 text-sm mb-6">Mở ứng dụng ngân hàng và quét mã để thanh toán nhanh chóng.</p>
+                    
+                    <!-- QR Code Placeholder - Thay src bằng link ảnh QR thật của bạn -->
+                    <div class="w-48 h-48 bg-white rounded-xl p-2 mb-6">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=ChuyenKhoanGiaVe&color=000000" alt="Mã QR Thanh Toán" class="w-full h-full object-contain">
+                    </div>
+                    
+                    <div class="bg-gray-800 p-4 rounded-lg w-full text-left border border-gray-700">
+                        <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Chủ tài khoản</p>
+                        <p class="font-bold text-sm mb-3">SHE GLOBAL COMMUNITY</p>
+                        <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Số tài khoản</p>
+                        <p class="font-bold text-sm mb-3">1234567890 (Vietcombank)</p>
+                        <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Nội dung CK</p>
+                        <p class="font-bold text-sm text-brand">X2 [Họ tên] [SĐT]</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-8 text-gray-500 text-sm">
+                <i class="fa-solid fa-circle-info text-brand mr-1"></i> Sau khi chuyển khoản thành công, vui lòng điền form xác nhận bên dưới.
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section id="register" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">ĐĂNG KÝ THAM DỰ</h2>
+                <p class="text-gray-600">Vui lòng điền thông tin bên dưới để hoàn tất xác nhận tham gia sự kiện.</p>
+            </div>
+
+            <form class="bg-white p-8 md:p-10 rounded-3xl shadow-2xl border border-gray-100">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Họ và tên *</label>
+                        <input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50 focus:bg-white" placeholder="VD: Nguyễn Văn A">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Số điện thoại (Zalo) *</label>
+                        <input type="tel" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50 focus:bg-white" placeholder="VD: 0901234567">
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Email *</label>
+                    <input type="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50 focus:bg-white" placeholder="VD: email@example.com">
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Link LinkedIn Profile</label>
+                    <input type="url" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50 focus:bg-white" placeholder="https://linkedin.com/in/yourprofile">
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Lĩnh vực hoạt động *</label>
+                    <select required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50 focus:bg-white text-gray-700">
+                        <option value="">Chọn lĩnh vực...</option>
+                        <option value="solopreneur">Solopreneur</option>
+                        <option value="trainer">Trainer</option>
+                        <option value="coach">Coach</option>
+                        <option value="sme">SME Owner</option>
+                        <option value="other">Khác</option>
+                    </select>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-3">Mục tiêu tham gia (Có thể chọn nhiều)</label>
+                    <div class="space-y-3">
+                        <label class="flex items-center gap-3 cursor-pointer">
+                            <input type="checkbox" class="w-5 h-5 text-brand rounded focus:ring-brand border-gray-300">
+                            <span class="text-gray-700">Xây dựng thương hiệu cá nhân</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer">
+                            <input type="checkbox" class="w-5 h-5 text-brand rounded focus:ring-brand border-gray-300">
+                            <span class="text-gray-700">Ứng dụng AI vào công việc</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer">
+                            <input type="checkbox" class="w-5 h-5 text-brand rounded focus:ring-brand border-gray-300">
+                            <span class="text-gray-700">Mở rộng network</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Câu hỏi dành cho diễn giả (Nếu có)</label>
+                    <textarea rows="3" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50 focus:bg-white resize-none" placeholder="Nhập câu hỏi của bạn..."></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-brand hover:bg-brand-dark text-white font-bold text-lg py-4 rounded-xl transition shadow-lg shadow-brand/30 transform hover:-translate-y-1">
+                    👉 XÁC NHẬN ĐĂNG KÝ
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex flex-col items-center md:items-start gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 bg-brand text-white rounded flex items-center justify-center font-bold text-sm">
+                        S
+                    </div>
+                    <span class="font-bold text-lg text-white">SHE GLOBAL COMMUNITY</span>
+                </div>
+                <p class="text-sm">Đơn vị tổ chức sự kiện.</p>
+            </div>
+            
+            <div class="flex flex-col items-center md:items-end gap-2">
+                <p class="text-sm flex items-center gap-2">
+                    <i class="fa-solid fa-globe"></i> Website: <a href="https://shecommunityglobal.com" class="text-brand hover:underline">shecommunityglobal.com</a>
+                </p>
+                <p class="text-sm flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot"></i> 22B Nguyễn Thị Diệu, P.6, Q.3, TP.HCM
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-8 pt-8 border-t border-gray-800 text-center text-xs">
+            &copy; 2026 She Global Community. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
